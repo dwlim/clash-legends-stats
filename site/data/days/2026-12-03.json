@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T20:04:33.494641+00:00",
+  "generated_at": "2026-12-03T21:06:31.230989+00:00",
   "groups": [
     {
       "count": 222,
@@ -40455,6 +40455,706 @@
       "example": {
         "decoded": true,
         "fullArmy": true,
+        "raw": "h0p10e14_51-1p9e48_17-2p17e24_22-7p4e53_60i1x91-1x2-1x6-1x64-1x147d1x120-1x9-1x98u5x7-2x150-5x195-6x57-2x58-2x123-3x84-3x1-1x197-1x10-2x82s3x35-5x10-1x5-1x53",
+        "sections": {
+          "clanCastleSpells": [
+            {
+              "count": 1,
+              "id": 120,
+              "name": "Totem Spell"
+            },
+            {
+              "count": 1,
+              "id": 9,
+              "name": "Poison Spell"
+            },
+            {
+              "count": 1,
+              "id": 98,
+              "name": "Revive Spell"
+            }
+          ],
+          "heroes": [
+            {
+              "equipment": [
+                {
+                  "id": 14,
+                  "name": "Spiky Ball"
+                },
+                {
+                  "id": 51,
+                  "name": "Stick Horse"
+                }
+              ],
+              "id": 0,
+              "name": "Barbarian King",
+              "pets": [
+                {
+                  "id": 10,
+                  "name": "Spirit Fox"
+                }
+              ]
+            },
+            {
+              "equipment": [
+                {
+                  "id": 48,
+                  "name": "Action Figure"
+                },
+                {
+                  "id": 17,
+                  "name": "Giant Arrow"
+                }
+              ],
+              "id": 1,
+              "name": "Archer Queen",
+              "pets": [
+                {
+                  "id": 9,
+                  "name": "Frosty"
+                }
+              ]
+            },
+            {
+              "equipment": [
+                {
+                  "id": 22,
+                  "name": "Fireball"
+                },
+                {
+                  "id": 24,
+                  "name": "Rage Gem"
+                }
+              ],
+              "id": 2,
+              "name": "Grand Warden",
+              "pets": [
+                {
+                  "id": 17,
+                  "name": "Greedy Raven"
+                }
+              ]
+            },
+            {
+              "equipment": [
+                {
+                  "id": 60,
+                  "name": "Revenge Deck"
+                },
+                {
+                  "id": 53,
+                  "name": "Rocket Backpack"
+                }
+              ],
+              "id": 7,
+              "name": "Dragon Duke",
+              "pets": [
+                {
+                  "id": 4,
+                  "name": "Phoenix"
+                }
+              ]
+            }
+          ],
+          "reinforcements": [
+            {
+              "count": 1,
+              "id": 91,
+              "name": "Flame Flinger"
+            },
+            {
+              "count": 1,
+              "id": 2,
+              "name": "Goblin"
+            },
+            {
+              "count": 1,
+              "id": 6,
+              "name": "Wizard"
+            },
+            {
+              "count": 1,
+              "id": 64,
+              "name": "Super Valkyrie"
+            },
+            {
+              "count": 1,
+              "id": 147,
+              "name": "Super Yeti"
+            }
+          ],
+          "spells": [
+            {
+              "count": 3,
+              "id": 35,
+              "name": "Invisibility Spell"
+            },
+            {
+              "count": 5,
+              "id": 10,
+              "name": "Earthquake Spell"
+            },
+            {
+              "count": 1,
+              "id": 5,
+              "name": "Freeze Spell"
+            },
+            {
+              "count": 1,
+              "id": 53,
+              "name": "Recall Spell"
+            }
+          ],
+          "troops": [
+            {
+              "count": 5,
+              "id": 7,
+              "name": "Healer"
+            },
+            {
+              "count": 2,
+              "id": 150,
+              "name": "Furnace"
+            },
+            {
+              "count": 5,
+              "id": 195,
+              "name": "Unknown ID 195"
+            },
+            {
+              "count": 6,
+              "id": 57,
+              "name": "Rocket Balloon"
+            },
+            {
+              "count": 2,
+              "id": 58,
+              "name": "Ice Golem"
+            },
+            {
+              "count": 2,
+              "id": 123,
+              "name": "Druid"
+            },
+            {
+              "count": 3,
+              "id": 84,
+              "name": "Super Minion"
+            },
+            {
+              "count": 3,
+              "id": 1,
+              "name": "Archer"
+            },
+            {
+              "count": 1,
+              "id": 197,
+              "name": "Unknown ID 197"
+            },
+            {
+              "count": 1,
+              "id": 10,
+              "name": "Minion"
+            },
+            {
+              "count": 2,
+              "id": 82,
+              "name": "Headhunter"
+            }
+          ]
+        }
+      },
+      "label": "Healer Composition - Earthquake Heavy",
+      "players": [
+        {
+          "attack_count": 4,
+          "best_attack": {
+            "armyDecoded": {
+              "decoded": true,
+              "fullArmy": true,
+              "raw": "h0p10e14_51-1p9e17_48-2p17e22_24-7p4e53_60i1x91-5x84d1x53u1x53-8x57-5x7-2x150-4x1-4x84-2x58-3x82-3x123-2x10-2x0-5x4s3x35-5x10-1x5-1x120-1x9",
+              "sections": {
+                "clanCastleSpells": [
+                  {
+                    "count": 1,
+                    "id": 53,
+                    "name": "Recall Spell"
+                  }
+                ],
+                "heroes": [
+                  {
+                    "equipment": [
+                      {
+                        "id": 14,
+                        "name": "Spiky Ball"
+                      },
+                      {
+                        "id": 51,
+                        "name": "Stick Horse"
+                      }
+                    ],
+                    "id": 0,
+                    "name": "Barbarian King",
+                    "pets": [
+                      {
+                        "id": 10,
+                        "name": "Spirit Fox"
+                      }
+                    ]
+                  },
+                  {
+                    "equipment": [
+                      {
+                        "id": 48,
+                        "name": "Action Figure"
+                      },
+                      {
+                        "id": 17,
+                        "name": "Giant Arrow"
+                      }
+                    ],
+                    "id": 1,
+                    "name": "Archer Queen",
+                    "pets": [
+                      {
+                        "id": 9,
+                        "name": "Frosty"
+                      }
+                    ]
+                  },
+                  {
+                    "equipment": [
+                      {
+                        "id": 22,
+                        "name": "Fireball"
+                      },
+                      {
+                        "id": 24,
+                        "name": "Rage Gem"
+                      }
+                    ],
+                    "id": 2,
+                    "name": "Grand Warden",
+                    "pets": [
+                      {
+                        "id": 17,
+                        "name": "Greedy Raven"
+                      }
+                    ]
+                  },
+                  {
+                    "equipment": [
+                      {
+                        "id": 60,
+                        "name": "Revenge Deck"
+                      },
+                      {
+                        "id": 53,
+                        "name": "Rocket Backpack"
+                      }
+                    ],
+                    "id": 7,
+                    "name": "Dragon Duke",
+                    "pets": [
+                      {
+                        "id": 4,
+                        "name": "Phoenix"
+                      }
+                    ]
+                  }
+                ],
+                "reinforcements": [
+                  {
+                    "count": 1,
+                    "id": 91,
+                    "name": "Flame Flinger"
+                  },
+                  {
+                    "count": 5,
+                    "id": 84,
+                    "name": "Super Minion"
+                  }
+                ],
+                "spells": [
+                  {
+                    "count": 3,
+                    "id": 35,
+                    "name": "Invisibility Spell"
+                  },
+                  {
+                    "count": 5,
+                    "id": 10,
+                    "name": "Earthquake Spell"
+                  },
+                  {
+                    "count": 1,
+                    "id": 5,
+                    "name": "Freeze Spell"
+                  },
+                  {
+                    "count": 1,
+                    "id": 120,
+                    "name": "Totem Spell"
+                  },
+                  {
+                    "count": 1,
+                    "id": 9,
+                    "name": "Poison Spell"
+                  }
+                ],
+                "troops": [
+                  {
+                    "count": 1,
+                    "id": 53,
+                    "name": "Yeti"
+                  },
+                  {
+                    "count": 8,
+                    "id": 57,
+                    "name": "Rocket Balloon"
+                  },
+                  {
+                    "count": 5,
+                    "id": 7,
+                    "name": "Healer"
+                  },
+                  {
+                    "count": 2,
+                    "id": 150,
+                    "name": "Furnace"
+                  },
+                  {
+                    "count": 4,
+                    "id": 1,
+                    "name": "Archer"
+                  },
+                  {
+                    "count": 4,
+                    "id": 84,
+                    "name": "Super Minion"
+                  },
+                  {
+                    "count": 2,
+                    "id": 58,
+                    "name": "Ice Golem"
+                  },
+                  {
+                    "count": 3,
+                    "id": 82,
+                    "name": "Headhunter"
+                  },
+                  {
+                    "count": 3,
+                    "id": 123,
+                    "name": "Druid"
+                  },
+                  {
+                    "count": 2,
+                    "id": 10,
+                    "name": "Minion"
+                  },
+                  {
+                    "count": 2,
+                    "id": 0,
+                    "name": "Barbarian"
+                  },
+                  {
+                    "count": 5,
+                    "id": 4,
+                    "name": "Wall Breaker"
+                  }
+                ]
+              }
+            },
+            "armyLabel": "Healer Composition",
+            "armyShareCode": "h0p10e14_51-1p9e17_48-2p17e22_24-7p4e53_60i1x91-5x84d1x53u1x53-8x57-5x7-2x150-4x1-4x84-2x58-3x82-3x123-2x10-2x0-5x4s3x35-5x10-1x5-1x120-1x9",
+            "battleTime": 160,
+            "battleTimestamp": "20261203T205104.000Z",
+            "battleType": "legend",
+            "destructionPercentage": 100,
+            "opponentName": "NXV yuta.",
+            "opponentTag": "#PG8CVYGUR",
+            "opponentTownHallLevel": 18,
+            "playerName": "S ✧ ᶦᶦ",
+            "playerTag": "#RC009J0Y",
+            "playerTownHallLevel": null,
+            "polled_at": "2026-12-03T21:04:52.313965+00:00",
+            "sourcePollAt": "2026-12-03T21:04:52.313965+00:00",
+            "spellStyle": "Earthquake Heavy",
+            "stars": 3,
+            "tracking_day": "2026-12-03"
+          },
+          "name": "S ✧ ᶦᶦ",
+          "stats": {
+            "attack_count": 4,
+            "avg_destruction": 93.5,
+            "avg_stars": 2.25,
+            "destruction_total": 374,
+            "stars_total": 9,
+            "three_star_rate": 25.0
+          },
+          "tag": "#RC009J0Y"
+        },
+        {
+          "attack_count": 4,
+          "best_attack": {
+            "armyDecoded": {
+              "decoded": true,
+              "fullArmy": true,
+              "raw": "h0p10e14_51-1p9e48_17-2p17e24_22-7p4e53_60i1x91-1x2-1x6-1x64-1x147d1x120-1x9-1x98u5x7-2x150-5x195-6x57-2x58-2x123-3x84-3x1-1x197-1x10-2x82s3x35-5x10-1x5-1x53",
+              "sections": {
+                "clanCastleSpells": [
+                  {
+                    "count": 1,
+                    "id": 120,
+                    "name": "Totem Spell"
+                  },
+                  {
+                    "count": 1,
+                    "id": 9,
+                    "name": "Poison Spell"
+                  },
+                  {
+                    "count": 1,
+                    "id": 98,
+                    "name": "Revive Spell"
+                  }
+                ],
+                "heroes": [
+                  {
+                    "equipment": [
+                      {
+                        "id": 14,
+                        "name": "Spiky Ball"
+                      },
+                      {
+                        "id": 51,
+                        "name": "Stick Horse"
+                      }
+                    ],
+                    "id": 0,
+                    "name": "Barbarian King",
+                    "pets": [
+                      {
+                        "id": 10,
+                        "name": "Spirit Fox"
+                      }
+                    ]
+                  },
+                  {
+                    "equipment": [
+                      {
+                        "id": 48,
+                        "name": "Action Figure"
+                      },
+                      {
+                        "id": 17,
+                        "name": "Giant Arrow"
+                      }
+                    ],
+                    "id": 1,
+                    "name": "Archer Queen",
+                    "pets": [
+                      {
+                        "id": 9,
+                        "name": "Frosty"
+                      }
+                    ]
+                  },
+                  {
+                    "equipment": [
+                      {
+                        "id": 22,
+                        "name": "Fireball"
+                      },
+                      {
+                        "id": 24,
+                        "name": "Rage Gem"
+                      }
+                    ],
+                    "id": 2,
+                    "name": "Grand Warden",
+                    "pets": [
+                      {
+                        "id": 17,
+                        "name": "Greedy Raven"
+                      }
+                    ]
+                  },
+                  {
+                    "equipment": [
+                      {
+                        "id": 60,
+                        "name": "Revenge Deck"
+                      },
+                      {
+                        "id": 53,
+                        "name": "Rocket Backpack"
+                      }
+                    ],
+                    "id": 7,
+                    "name": "Dragon Duke",
+                    "pets": [
+                      {
+                        "id": 4,
+                        "name": "Phoenix"
+                      }
+                    ]
+                  }
+                ],
+                "reinforcements": [
+                  {
+                    "count": 1,
+                    "id": 91,
+                    "name": "Flame Flinger"
+                  },
+                  {
+                    "count": 1,
+                    "id": 2,
+                    "name": "Goblin"
+                  },
+                  {
+                    "count": 1,
+                    "id": 6,
+                    "name": "Wizard"
+                  },
+                  {
+                    "count": 1,
+                    "id": 64,
+                    "name": "Super Valkyrie"
+                  },
+                  {
+                    "count": 1,
+                    "id": 147,
+                    "name": "Super Yeti"
+                  }
+                ],
+                "spells": [
+                  {
+                    "count": 3,
+                    "id": 35,
+                    "name": "Invisibility Spell"
+                  },
+                  {
+                    "count": 5,
+                    "id": 10,
+                    "name": "Earthquake Spell"
+                  },
+                  {
+                    "count": 1,
+                    "id": 5,
+                    "name": "Freeze Spell"
+                  },
+                  {
+                    "count": 1,
+                    "id": 53,
+                    "name": "Recall Spell"
+                  }
+                ],
+                "troops": [
+                  {
+                    "count": 5,
+                    "id": 7,
+                    "name": "Healer"
+                  },
+                  {
+                    "count": 2,
+                    "id": 150,
+                    "name": "Furnace"
+                  },
+                  {
+                    "count": 5,
+                    "id": 195,
+                    "name": "Unknown ID 195"
+                  },
+                  {
+                    "count": 6,
+                    "id": 57,
+                    "name": "Rocket Balloon"
+                  },
+                  {
+                    "count": 2,
+                    "id": 58,
+                    "name": "Ice Golem"
+                  },
+                  {
+                    "count": 2,
+                    "id": 123,
+                    "name": "Druid"
+                  },
+                  {
+                    "count": 3,
+                    "id": 84,
+                    "name": "Super Minion"
+                  },
+                  {
+                    "count": 3,
+                    "id": 1,
+                    "name": "Archer"
+                  },
+                  {
+                    "count": 1,
+                    "id": 197,
+                    "name": "Unknown ID 197"
+                  },
+                  {
+                    "count": 1,
+                    "id": 10,
+                    "name": "Minion"
+                  },
+                  {
+                    "count": 2,
+                    "id": 82,
+                    "name": "Headhunter"
+                  }
+                ]
+              }
+            },
+            "armyLabel": "Healer Composition",
+            "armyShareCode": "h0p10e14_51-1p9e48_17-2p17e24_22-7p4e53_60i1x91-1x2-1x6-1x64-1x147d1x120-1x9-1x98u5x7-2x150-5x195-6x57-2x58-2x123-3x84-3x1-1x197-1x10-2x82s3x35-5x10-1x5-1x53",
+            "battleTime": 180,
+            "battleTimestamp": "20261203T052120.000Z",
+            "battleType": "legend",
+            "destructionPercentage": 99,
+            "opponentName": "戦Eren Yeager四",
+            "opponentTag": "#2YVURVYPY",
+            "opponentTownHallLevel": 18,
+            "playerName": "SSE Checco",
+            "playerTag": "#CRRULYJL",
+            "playerTownHallLevel": null,
+            "polled_at": "2026-12-03T05:29:03.411333+00:00",
+            "sourcePollAt": "2026-12-03T05:29:03.411333+00:00",
+            "spellStyle": "Earthquake Heavy",
+            "stars": 2,
+            "tracking_day": "2026-12-03"
+          },
+          "name": "SSE Checco",
+          "stats": {
+            "attack_count": 4,
+            "avg_destruction": 88.5,
+            "avg_stars": 1.5,
+            "destruction_total": 354,
+            "stars_total": 6,
+            "three_star_rate": 0.0
+          },
+          "tag": "#CRRULYJL"
+        }
+      ],
+      "stats": {
+        "attack_count": 8,
+        "avg_destruction": 91.0,
+        "avg_stars": 1.875,
+        "destruction_total": 728,
+        "stars_total": 15,
+        "three_star_rate": 12.5
+      },
+      "uniqueUsers": 2
+    },
+    {
+      "count": 8,
+      "example": {
+        "decoded": true,
+        "fullArmy": true,
         "raw": "h0p8e8_14-1p9e48_39-2p7e19_5-7p4e52_53i2x80d1x2-1x70u1x135-1x12-2x1-2x10-1x28-4x58-18x195s6x35-1x9-2x5-2x120",
         "sections": {
           "clanCastleSpells": [
@@ -42342,477 +43042,6 @@
         "destruction_total": 343,
         "stars_total": 8,
         "three_star_rate": 25.0
-      },
-      "uniqueUsers": 1
-    },
-    {
-      "count": 4,
-      "example": {
-        "decoded": true,
-        "fullArmy": true,
-        "raw": "h0p10e14_51-1p9e48_17-2p17e24_22-7p4e53_60i1x91-1x2-1x6-1x64-1x147d1x120-1x9-1x98u5x7-2x150-5x195-6x57-2x58-2x123-3x84-3x1-1x197-1x10-2x82s3x35-5x10-1x5-1x53",
-        "sections": {
-          "clanCastleSpells": [
-            {
-              "count": 1,
-              "id": 120,
-              "name": "Totem Spell"
-            },
-            {
-              "count": 1,
-              "id": 9,
-              "name": "Poison Spell"
-            },
-            {
-              "count": 1,
-              "id": 98,
-              "name": "Revive Spell"
-            }
-          ],
-          "heroes": [
-            {
-              "equipment": [
-                {
-                  "id": 14,
-                  "name": "Spiky Ball"
-                },
-                {
-                  "id": 51,
-                  "name": "Stick Horse"
-                }
-              ],
-              "id": 0,
-              "name": "Barbarian King",
-              "pets": [
-                {
-                  "id": 10,
-                  "name": "Spirit Fox"
-                }
-              ]
-            },
-            {
-              "equipment": [
-                {
-                  "id": 48,
-                  "name": "Action Figure"
-                },
-                {
-                  "id": 17,
-                  "name": "Giant Arrow"
-                }
-              ],
-              "id": 1,
-              "name": "Archer Queen",
-              "pets": [
-                {
-                  "id": 9,
-                  "name": "Frosty"
-                }
-              ]
-            },
-            {
-              "equipment": [
-                {
-                  "id": 22,
-                  "name": "Fireball"
-                },
-                {
-                  "id": 24,
-                  "name": "Rage Gem"
-                }
-              ],
-              "id": 2,
-              "name": "Grand Warden",
-              "pets": [
-                {
-                  "id": 17,
-                  "name": "Greedy Raven"
-                }
-              ]
-            },
-            {
-              "equipment": [
-                {
-                  "id": 60,
-                  "name": "Revenge Deck"
-                },
-                {
-                  "id": 53,
-                  "name": "Rocket Backpack"
-                }
-              ],
-              "id": 7,
-              "name": "Dragon Duke",
-              "pets": [
-                {
-                  "id": 4,
-                  "name": "Phoenix"
-                }
-              ]
-            }
-          ],
-          "reinforcements": [
-            {
-              "count": 1,
-              "id": 91,
-              "name": "Flame Flinger"
-            },
-            {
-              "count": 1,
-              "id": 2,
-              "name": "Goblin"
-            },
-            {
-              "count": 1,
-              "id": 6,
-              "name": "Wizard"
-            },
-            {
-              "count": 1,
-              "id": 64,
-              "name": "Super Valkyrie"
-            },
-            {
-              "count": 1,
-              "id": 147,
-              "name": "Super Yeti"
-            }
-          ],
-          "spells": [
-            {
-              "count": 3,
-              "id": 35,
-              "name": "Invisibility Spell"
-            },
-            {
-              "count": 5,
-              "id": 10,
-              "name": "Earthquake Spell"
-            },
-            {
-              "count": 1,
-              "id": 5,
-              "name": "Freeze Spell"
-            },
-            {
-              "count": 1,
-              "id": 53,
-              "name": "Recall Spell"
-            }
-          ],
-          "troops": [
-            {
-              "count": 5,
-              "id": 7,
-              "name": "Healer"
-            },
-            {
-              "count": 2,
-              "id": 150,
-              "name": "Furnace"
-            },
-            {
-              "count": 5,
-              "id": 195,
-              "name": "Unknown ID 195"
-            },
-            {
-              "count": 6,
-              "id": 57,
-              "name": "Rocket Balloon"
-            },
-            {
-              "count": 2,
-              "id": 58,
-              "name": "Ice Golem"
-            },
-            {
-              "count": 2,
-              "id": 123,
-              "name": "Druid"
-            },
-            {
-              "count": 3,
-              "id": 84,
-              "name": "Super Minion"
-            },
-            {
-              "count": 3,
-              "id": 1,
-              "name": "Archer"
-            },
-            {
-              "count": 1,
-              "id": 197,
-              "name": "Unknown ID 197"
-            },
-            {
-              "count": 1,
-              "id": 10,
-              "name": "Minion"
-            },
-            {
-              "count": 2,
-              "id": 82,
-              "name": "Headhunter"
-            }
-          ]
-        }
-      },
-      "label": "Healer Composition - Earthquake Heavy",
-      "players": [
-        {
-          "attack_count": 4,
-          "best_attack": {
-            "armyDecoded": {
-              "decoded": true,
-              "fullArmy": true,
-              "raw": "h0p10e14_51-1p9e48_17-2p17e24_22-7p4e53_60i1x91-1x2-1x6-1x64-1x147d1x120-1x9-1x98u5x7-2x150-5x195-6x57-2x58-2x123-3x84-3x1-1x197-1x10-2x82s3x35-5x10-1x5-1x53",
-              "sections": {
-                "clanCastleSpells": [
-                  {
-                    "count": 1,
-                    "id": 120,
-                    "name": "Totem Spell"
-                  },
-                  {
-                    "count": 1,
-                    "id": 9,
-                    "name": "Poison Spell"
-                  },
-                  {
-                    "count": 1,
-                    "id": 98,
-                    "name": "Revive Spell"
-                  }
-                ],
-                "heroes": [
-                  {
-                    "equipment": [
-                      {
-                        "id": 14,
-                        "name": "Spiky Ball"
-                      },
-                      {
-                        "id": 51,
-                        "name": "Stick Horse"
-                      }
-                    ],
-                    "id": 0,
-                    "name": "Barbarian King",
-                    "pets": [
-                      {
-                        "id": 10,
-                        "name": "Spirit Fox"
-                      }
-                    ]
-                  },
-                  {
-                    "equipment": [
-                      {
-                        "id": 48,
-                        "name": "Action Figure"
-                      },
-                      {
-                        "id": 17,
-                        "name": "Giant Arrow"
-                      }
-                    ],
-                    "id": 1,
-                    "name": "Archer Queen",
-                    "pets": [
-                      {
-                        "id": 9,
-                        "name": "Frosty"
-                      }
-                    ]
-                  },
-                  {
-                    "equipment": [
-                      {
-                        "id": 22,
-                        "name": "Fireball"
-                      },
-                      {
-                        "id": 24,
-                        "name": "Rage Gem"
-                      }
-                    ],
-                    "id": 2,
-                    "name": "Grand Warden",
-                    "pets": [
-                      {
-                        "id": 17,
-                        "name": "Greedy Raven"
-                      }
-                    ]
-                  },
-                  {
-                    "equipment": [
-                      {
-                        "id": 60,
-                        "name": "Revenge Deck"
-                      },
-                      {
-                        "id": 53,
-                        "name": "Rocket Backpack"
-                      }
-                    ],
-                    "id": 7,
-                    "name": "Dragon Duke",
-                    "pets": [
-                      {
-                        "id": 4,
-                        "name": "Phoenix"
-                      }
-                    ]
-                  }
-                ],
-                "reinforcements": [
-                  {
-                    "count": 1,
-                    "id": 91,
-                    "name": "Flame Flinger"
-                  },
-                  {
-                    "count": 1,
-                    "id": 2,
-                    "name": "Goblin"
-                  },
-                  {
-                    "count": 1,
-                    "id": 6,
-                    "name": "Wizard"
-                  },
-                  {
-                    "count": 1,
-                    "id": 64,
-                    "name": "Super Valkyrie"
-                  },
-                  {
-                    "count": 1,
-                    "id": 147,
-                    "name": "Super Yeti"
-                  }
-                ],
-                "spells": [
-                  {
-                    "count": 3,
-                    "id": 35,
-                    "name": "Invisibility Spell"
-                  },
-                  {
-                    "count": 5,
-                    "id": 10,
-                    "name": "Earthquake Spell"
-                  },
-                  {
-                    "count": 1,
-                    "id": 5,
-                    "name": "Freeze Spell"
-                  },
-                  {
-                    "count": 1,
-                    "id": 53,
-                    "name": "Recall Spell"
-                  }
-                ],
-                "troops": [
-                  {
-                    "count": 5,
-                    "id": 7,
-                    "name": "Healer"
-                  },
-                  {
-                    "count": 2,
-                    "id": 150,
-                    "name": "Furnace"
-                  },
-                  {
-                    "count": 5,
-                    "id": 195,
-                    "name": "Unknown ID 195"
-                  },
-                  {
-                    "count": 6,
-                    "id": 57,
-                    "name": "Rocket Balloon"
-                  },
-                  {
-                    "count": 2,
-                    "id": 58,
-                    "name": "Ice Golem"
-                  },
-                  {
-                    "count": 2,
-                    "id": 123,
-                    "name": "Druid"
-                  },
-                  {
-                    "count": 3,
-                    "id": 84,
-                    "name": "Super Minion"
-                  },
-                  {
-                    "count": 3,
-                    "id": 1,
-                    "name": "Archer"
-                  },
-                  {
-                    "count": 1,
-                    "id": 197,
-                    "name": "Unknown ID 197"
-                  },
-                  {
-                    "count": 1,
-                    "id": 10,
-                    "name": "Minion"
-                  },
-                  {
-                    "count": 2,
-                    "id": 82,
-                    "name": "Headhunter"
-                  }
-                ]
-              }
-            },
-            "armyLabel": "Healer Composition",
-            "armyShareCode": "h0p10e14_51-1p9e48_17-2p17e24_22-7p4e53_60i1x91-1x2-1x6-1x64-1x147d1x120-1x9-1x98u5x7-2x150-5x195-6x57-2x58-2x123-3x84-3x1-1x197-1x10-2x82s3x35-5x10-1x5-1x53",
-            "battleTime": 180,
-            "battleTimestamp": "20261203T052120.000Z",
-            "battleType": "legend",
-            "destructionPercentage": 99,
-            "opponentName": "戦Eren Yeager四",
-            "opponentTag": "#2YVURVYPY",
-            "opponentTownHallLevel": 18,
-            "playerName": "SSE Checco",
-            "playerTag": "#CRRULYJL",
-            "playerTownHallLevel": null,
-            "polled_at": "2026-12-03T05:29:03.411333+00:00",
-            "sourcePollAt": "2026-12-03T05:29:03.411333+00:00",
-            "spellStyle": "Earthquake Heavy",
-            "stars": 2,
-            "tracking_day": "2026-12-03"
-          },
-          "name": "SSE Checco",
-          "stats": {
-            "attack_count": 4,
-            "avg_destruction": 88.5,
-            "avg_stars": 1.5,
-            "destruction_total": 354,
-            "stars_total": 6,
-            "three_star_rate": 0.0
-          },
-          "tag": "#CRRULYJL"
-        }
-      ],
-      "stats": {
-        "attack_count": 4,
-        "avg_destruction": 88.5,
-        "avg_stars": 1.5,
-        "destruction_total": 354,
-        "stars_total": 6,
-        "three_star_rate": 0.0
       },
       "uniqueUsers": 1
     },
@@ -45251,6 +45480,17 @@
         "three_star_rate": 66.667
       }
     },
+    "#RC009J0Y": {
+      "best_army_count": 4,
+      "stats": {
+        "attack_count": 4,
+        "avg_destruction": 93.5,
+        "avg_stars": 2.25,
+        "destruction_total": 374,
+        "stars_total": 9,
+        "three_star_rate": 25.0
+      }
+    },
     "#RJURUU8J": {
       "best_army_count": 8,
       "stats": {
@@ -45555,17 +45795,17 @@
     "tracking_day": "2026-12-03"
   },
   "stats": {
-    "attack_records": 1364,
+    "attack_records": 1370,
     "avg_attacks_per_player": 5.8,
     "favorite_groups": 31,
     "most_popular_army": 222,
     "overall": {
-      "attack_count": 1001,
-      "avg_destruction": 91.512,
-      "avg_stars": 2.306,
-      "destruction_total": 91604,
-      "stars_total": 2308,
-      "three_star_rate": 39.76
+      "attack_count": 1005,
+      "avg_destruction": 91.52,
+      "avg_stars": 2.305,
+      "destruction_total": 91978,
+      "stars_total": 2317,
+      "three_star_rate": 39.701
     },
     "top_players": 200
   },
