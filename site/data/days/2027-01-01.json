@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T08:38:49.555734+00:00",
+  "generated_at": "2027-01-01T09:40:53.593810+00:00",
   "groups": [
     {
       "count": 249,
@@ -10739,7 +10739,7 @@
       "uniqueUsers": 50
     },
     {
-      "count": 143,
+      "count": 150,
       "example": {
         "decoded": true,
         "fullArmy": true,
@@ -14140,16 +14140,36 @@
             "armyDecoded": {
               "decoded": true,
               "fullArmy": true,
-              "raw": "h1p9e48_17-2m1p16e4_5-6p17e49_43-7p4e60_53i1x5-1x63-1x76d4x11u1x188-1x76-15x199-4x63-1x23-2x1s3x10-3x5-2x120-1x9-1x70",
+              "raw": "h0p11e51_63-1p9e17_48-2m1p17e4_5-7p4e53_60i1x8-1x76d2x35u14x199-4x63-1x188-1x76-1x23-1x12-5x1-2x10-1x0s3x10-1x70-2x5-2x120-1x98",
               "sections": {
                 "clanCastleSpells": [
                   {
-                    "count": 4,
-                    "id": 11,
-                    "name": "Haste Spell"
+                    "count": 2,
+                    "id": 35,
+                    "name": "Invisibility Spell"
                   }
                 ],
                 "heroes": [
+                  {
+                    "equipment": [
+                      {
+                        "id": 51,
+                        "name": "Stick Horse"
+                      },
+                      {
+                        "id": 63,
+                        "name": "Unknown ID 63"
+                      }
+                    ],
+                    "id": 0,
+                    "name": "Barbarian King",
+                    "pets": [
+                      {
+                        "id": 11,
+                        "name": "Angry Jelly"
+                      }
+                    ]
+                  },
                   {
                     "equipment": [
                       {
@@ -14185,26 +14205,6 @@
                     "name": "Grand Warden",
                     "pets": [
                       {
-                        "id": 16,
-                        "name": "Sneezy"
-                      }
-                    ]
-                  },
-                  {
-                    "equipment": [
-                      {
-                        "id": 43,
-                        "name": "Dark Orb"
-                      },
-                      {
-                        "id": 49,
-                        "name": "Meteor Staff"
-                      }
-                    ],
-                    "id": 6,
-                    "name": "Minion Prince",
-                    "pets": [
-                      {
                         "id": 17,
                         "name": "Greedy Raven"
                       }
@@ -14234,13 +14234,8 @@
                 "reinforcements": [
                   {
                     "count": 1,
-                    "id": 5,
-                    "name": "Balloon"
-                  },
-                  {
-                    "count": 1,
-                    "id": 63,
-                    "name": "Inferno Dragon"
+                    "id": 8,
+                    "name": "Dragon"
                   },
                   {
                     "count": 1,
@@ -14255,7 +14250,12 @@
                     "name": "Earthquake Spell"
                   },
                   {
-                    "count": 3,
+                    "count": 1,
+                    "id": 70,
+                    "name": "Overgrowth Spell"
+                  },
+                  {
+                    "count": 2,
                     "id": 5,
                     "name": "Freeze Spell"
                   },
@@ -14266,16 +14266,21 @@
                   },
                   {
                     "count": 1,
-                    "id": 9,
-                    "name": "Poison Spell"
-                  },
-                  {
-                    "count": 1,
-                    "id": 70,
-                    "name": "Overgrowth Spell"
+                    "id": 98,
+                    "name": "Revive Spell"
                   }
                 ],
                 "troops": [
+                  {
+                    "count": 14,
+                    "id": 199,
+                    "name": "Unknown ID 199"
+                  },
+                  {
+                    "count": 4,
+                    "id": 63,
+                    "name": "Inferno Dragon"
+                  },
                   {
                     "count": 1,
                     "id": 188,
@@ -14287,47 +14292,52 @@
                     "name": "Ice Hound"
                   },
                   {
-                    "count": 15,
-                    "id": 199,
-                    "name": "Unknown ID 199"
-                  },
-                  {
-                    "count": 4,
-                    "id": 63,
-                    "name": "Inferno Dragon"
-                  },
-                  {
                     "count": 1,
                     "id": 23,
                     "name": "Baby Dragon"
                   },
                   {
-                    "count": 2,
+                    "count": 1,
+                    "id": 12,
+                    "name": "Valkyrie"
+                  },
+                  {
+                    "count": 5,
                     "id": 1,
                     "name": "Archer"
+                  },
+                  {
+                    "count": 2,
+                    "id": 10,
+                    "name": "Minion"
+                  },
+                  {
+                    "count": 1,
+                    "id": 0,
+                    "name": "Barbarian"
                   }
                 ]
               }
             },
             "armyLabel": "Inferno Dragon Composition",
-            "armyShareCode": "h1p9e48_17-2m1p16e4_5-6p17e49_43-7p4e60_53i1x5-1x63-1x76d4x11u1x188-1x76-15x199-4x63-1x23-2x1s3x10-3x5-2x120-1x9-1x70",
-            "battleTime": 112,
-            "battleTimestamp": "20270101T081337.000Z",
+            "armyShareCode": "h0p11e51_63-1p9e17_48-2m1p17e4_5-7p4e53_60i1x8-1x76d2x35u14x199-4x63-1x188-1x76-1x23-1x12-5x1-2x10-1x0s3x10-1x70-2x5-2x120-1x98",
+            "battleTime": 132,
+            "battleTimestamp": "20270101T090305.000Z",
             "battleType": "legend",
             "destructionPercentage": 100,
-            "opponentName": "Bleue Pirate",
-            "opponentTag": "#LPLU9LQC",
+            "opponentName": "KR ✠ « PABLO »",
+            "opponentTag": "#V0V9V9G8",
             "opponentTownHallLevel": 18,
-            "playerName": "❤️Minh-Hoàng❤️",
-            "playerTag": "#2PPJJUCUC",
+            "playerName": "Th19 Player",
+            "playerTag": "#8UUPLV9CG",
             "playerTownHallLevel": null,
-            "polled_at": "2027-01-01T08:37:04.126292+00:00",
-            "sourcePollAt": "2027-01-01T08:37:04.126292+00:00",
+            "polled_at": "2027-01-01T09:39:09.010728+00:00",
+            "sourcePollAt": "2027-01-01T09:39:09.010728+00:00",
             "spellStyle": "Balanced",
             "stars": 3,
             "tracking_day": "2027-01-01"
           },
-          "name": "❤️Minh-Hoàng❤️",
+          "name": "Th19 Player",
           "stats": {
             "attack_count": 4,
             "avg_destruction": 99.0,
@@ -14336,7 +14346,7 @@
             "stars_total": 11,
             "three_star_rate": 75.0
           },
-          "tag": "#2PPJJUCUC"
+          "tag": "#8UUPLV9CG"
         },
         {
           "attack_count": 8,
@@ -15837,6 +15847,210 @@
           "tag": "#LYJCJY98Y"
         },
         {
+          "attack_count": 7,
+          "best_attack": {
+            "armyDecoded": {
+              "decoded": true,
+              "fullArmy": true,
+              "raw": "h1p9e48_17-2m1p16e4_5-6p17e49_43-7p4e60_53i1x5-1x63-1x76d4x11u2x1-1x188-1x76-15x199-4x63-1x23s3x10-2x120-1x9-3x5-1x70",
+              "sections": {
+                "clanCastleSpells": [
+                  {
+                    "count": 4,
+                    "id": 11,
+                    "name": "Haste Spell"
+                  }
+                ],
+                "heroes": [
+                  {
+                    "equipment": [
+                      {
+                        "id": 48,
+                        "name": "Action Figure"
+                      },
+                      {
+                        "id": 17,
+                        "name": "Giant Arrow"
+                      }
+                    ],
+                    "id": 1,
+                    "name": "Archer Queen",
+                    "pets": [
+                      {
+                        "id": 9,
+                        "name": "Frosty"
+                      }
+                    ]
+                  },
+                  {
+                    "equipment": [
+                      {
+                        "id": 4,
+                        "name": "Eternal Tome"
+                      },
+                      {
+                        "id": 5,
+                        "name": "Life Gem"
+                      }
+                    ],
+                    "id": 2,
+                    "name": "Grand Warden",
+                    "pets": [
+                      {
+                        "id": 16,
+                        "name": "Sneezy"
+                      }
+                    ]
+                  },
+                  {
+                    "equipment": [
+                      {
+                        "id": 43,
+                        "name": "Dark Orb"
+                      },
+                      {
+                        "id": 49,
+                        "name": "Meteor Staff"
+                      }
+                    ],
+                    "id": 6,
+                    "name": "Minion Prince",
+                    "pets": [
+                      {
+                        "id": 17,
+                        "name": "Greedy Raven"
+                      }
+                    ]
+                  },
+                  {
+                    "equipment": [
+                      {
+                        "id": 60,
+                        "name": "Revenge Deck"
+                      },
+                      {
+                        "id": 53,
+                        "name": "Rocket Backpack"
+                      }
+                    ],
+                    "id": 7,
+                    "name": "Dragon Duke",
+                    "pets": [
+                      {
+                        "id": 4,
+                        "name": "Phoenix"
+                      }
+                    ]
+                  }
+                ],
+                "reinforcements": [
+                  {
+                    "count": 1,
+                    "id": 5,
+                    "name": "Balloon"
+                  },
+                  {
+                    "count": 1,
+                    "id": 63,
+                    "name": "Inferno Dragon"
+                  },
+                  {
+                    "count": 1,
+                    "id": 76,
+                    "name": "Ice Hound"
+                  }
+                ],
+                "spells": [
+                  {
+                    "count": 3,
+                    "id": 10,
+                    "name": "Earthquake Spell"
+                  },
+                  {
+                    "count": 2,
+                    "id": 120,
+                    "name": "Totem Spell"
+                  },
+                  {
+                    "count": 1,
+                    "id": 9,
+                    "name": "Poison Spell"
+                  },
+                  {
+                    "count": 3,
+                    "id": 5,
+                    "name": "Freeze Spell"
+                  },
+                  {
+                    "count": 1,
+                    "id": 70,
+                    "name": "Overgrowth Spell"
+                  }
+                ],
+                "troops": [
+                  {
+                    "count": 2,
+                    "id": 1,
+                    "name": "Archer"
+                  },
+                  {
+                    "count": 1,
+                    "id": 188,
+                    "name": "Sky Wagon"
+                  },
+                  {
+                    "count": 1,
+                    "id": 76,
+                    "name": "Ice Hound"
+                  },
+                  {
+                    "count": 15,
+                    "id": 199,
+                    "name": "Unknown ID 199"
+                  },
+                  {
+                    "count": 4,
+                    "id": 63,
+                    "name": "Inferno Dragon"
+                  },
+                  {
+                    "count": 1,
+                    "id": 23,
+                    "name": "Baby Dragon"
+                  }
+                ]
+              }
+            },
+            "armyLabel": "Inferno Dragon Composition",
+            "armyShareCode": "h1p9e48_17-2m1p16e4_5-6p17e49_43-7p4e60_53i1x5-1x63-1x76d4x11u2x1-1x188-1x76-15x199-4x63-1x23s3x10-2x120-1x9-3x5-1x70",
+            "battleTime": 90,
+            "battleTimestamp": "20270101T092949.000Z",
+            "battleType": "legend",
+            "destructionPercentage": 100,
+            "opponentName": "***AmirReza***",
+            "opponentTag": "#8CRP9JPGJ",
+            "opponentTownHallLevel": 18,
+            "playerName": "❤️Minh-Hoàng❤️",
+            "playerTag": "#2PPJJUCUC",
+            "playerTownHallLevel": null,
+            "polled_at": "2027-01-01T09:39:09.010728+00:00",
+            "sourcePollAt": "2027-01-01T09:39:09.010728+00:00",
+            "spellStyle": "Balanced",
+            "stars": 3,
+            "tracking_day": "2027-01-01"
+          },
+          "name": "❤️Minh-Hoàng❤️",
+          "stats": {
+            "attack_count": 7,
+            "avg_destruction": 95.571,
+            "avg_stars": 2.571,
+            "destruction_total": 669,
+            "stars_total": 18,
+            "three_star_rate": 57.143
+          },
+          "tag": "#2PPJJUCUC"
+        },
+        {
           "attack_count": 6,
           "best_attack": {
             "armyDecoded": {
@@ -16510,14 +16724,14 @@
         }
       ],
       "stats": {
-        "attack_count": 143,
-        "avg_destruction": 98.301,
-        "avg_stars": 2.79,
-        "destruction_total": 14057,
-        "stars_total": 399,
-        "three_star_rate": 81.119
+        "attack_count": 150,
+        "avg_destruction": 98.173,
+        "avg_stars": 2.78,
+        "destruction_total": 14726,
+        "stars_total": 417,
+        "three_star_rate": 80.0
       },
-      "uniqueUsers": 26
+      "uniqueUsers": 27
     },
     {
       "count": 58,
@@ -39738,6 +39952,447 @@
       "example": {
         "decoded": true,
         "fullArmy": true,
+        "raw": "h0p11e51_63-2m1p17e5_4-4p4e13_6-6p16e49_43i1x5-1x63-1x76d1x70-2x11u1x6-5x1-2x76-12x199-3x63-1x188-1x12-1x23-3x10-2x0s1x10-5x35-2x5-1x9-2x120",
+        "sections": {
+          "clanCastleSpells": [
+            {
+              "count": 1,
+              "id": 70,
+              "name": "Overgrowth Spell"
+            },
+            {
+              "count": 2,
+              "id": 11,
+              "name": "Haste Spell"
+            }
+          ],
+          "heroes": [
+            {
+              "equipment": [
+                {
+                  "id": 51,
+                  "name": "Stick Horse"
+                },
+                {
+                  "id": 63,
+                  "name": "Unknown ID 63"
+                }
+              ],
+              "id": 0,
+              "name": "Barbarian King",
+              "pets": [
+                {
+                  "id": 11,
+                  "name": "Angry Jelly"
+                }
+              ]
+            },
+            {
+              "equipment": [
+                {
+                  "id": 4,
+                  "name": "Eternal Tome"
+                },
+                {
+                  "id": 5,
+                  "name": "Life Gem"
+                }
+              ],
+              "id": 2,
+              "name": "Grand Warden",
+              "pets": [
+                {
+                  "id": 17,
+                  "name": "Greedy Raven"
+                }
+              ]
+            },
+            {
+              "equipment": [
+                {
+                  "id": 13,
+                  "name": "Rocket Spear"
+                },
+                {
+                  "id": 6,
+                  "name": "Seeking Shield"
+                }
+              ],
+              "id": 4,
+              "name": "Royal Champion",
+              "pets": [
+                {
+                  "id": 4,
+                  "name": "Phoenix"
+                }
+              ]
+            },
+            {
+              "equipment": [
+                {
+                  "id": 43,
+                  "name": "Dark Orb"
+                },
+                {
+                  "id": 49,
+                  "name": "Meteor Staff"
+                }
+              ],
+              "id": 6,
+              "name": "Minion Prince",
+              "pets": [
+                {
+                  "id": 16,
+                  "name": "Sneezy"
+                }
+              ]
+            }
+          ],
+          "reinforcements": [
+            {
+              "count": 1,
+              "id": 5,
+              "name": "Balloon"
+            },
+            {
+              "count": 1,
+              "id": 63,
+              "name": "Inferno Dragon"
+            },
+            {
+              "count": 1,
+              "id": 76,
+              "name": "Ice Hound"
+            }
+          ],
+          "spells": [
+            {
+              "count": 1,
+              "id": 10,
+              "name": "Earthquake Spell"
+            },
+            {
+              "count": 5,
+              "id": 35,
+              "name": "Invisibility Spell"
+            },
+            {
+              "count": 2,
+              "id": 5,
+              "name": "Freeze Spell"
+            },
+            {
+              "count": 1,
+              "id": 9,
+              "name": "Poison Spell"
+            },
+            {
+              "count": 2,
+              "id": 120,
+              "name": "Totem Spell"
+            }
+          ],
+          "troops": [
+            {
+              "count": 1,
+              "id": 6,
+              "name": "Wizard"
+            },
+            {
+              "count": 5,
+              "id": 1,
+              "name": "Archer"
+            },
+            {
+              "count": 2,
+              "id": 76,
+              "name": "Ice Hound"
+            },
+            {
+              "count": 12,
+              "id": 199,
+              "name": "Unknown ID 199"
+            },
+            {
+              "count": 3,
+              "id": 63,
+              "name": "Inferno Dragon"
+            },
+            {
+              "count": 1,
+              "id": 188,
+              "name": "Sky Wagon"
+            },
+            {
+              "count": 1,
+              "id": 12,
+              "name": "Valkyrie"
+            },
+            {
+              "count": 1,
+              "id": 23,
+              "name": "Baby Dragon"
+            },
+            {
+              "count": 3,
+              "id": 10,
+              "name": "Minion"
+            },
+            {
+              "count": 2,
+              "id": 0,
+              "name": "Barbarian"
+            }
+          ]
+        }
+      },
+      "label": "Ice Hound Composition - Invis Charge",
+      "players": [
+        {
+          "attack_count": 5,
+          "best_attack": {
+            "armyDecoded": {
+              "decoded": true,
+              "fullArmy": true,
+              "raw": "h0p11e51_63-2m1p17e5_4-4p4e13_6-6p16e49_43i1x5-1x63-1x76d1x70-2x11u5x1-2x0-1x12-12x199-1x23-2x76-3x63-1x188-1x6-3x10s1x10-5x35-1x9-2x120-2x5",
+              "sections": {
+                "clanCastleSpells": [
+                  {
+                    "count": 1,
+                    "id": 70,
+                    "name": "Overgrowth Spell"
+                  },
+                  {
+                    "count": 2,
+                    "id": 11,
+                    "name": "Haste Spell"
+                  }
+                ],
+                "heroes": [
+                  {
+                    "equipment": [
+                      {
+                        "id": 51,
+                        "name": "Stick Horse"
+                      },
+                      {
+                        "id": 63,
+                        "name": "Unknown ID 63"
+                      }
+                    ],
+                    "id": 0,
+                    "name": "Barbarian King",
+                    "pets": [
+                      {
+                        "id": 11,
+                        "name": "Angry Jelly"
+                      }
+                    ]
+                  },
+                  {
+                    "equipment": [
+                      {
+                        "id": 4,
+                        "name": "Eternal Tome"
+                      },
+                      {
+                        "id": 5,
+                        "name": "Life Gem"
+                      }
+                    ],
+                    "id": 2,
+                    "name": "Grand Warden",
+                    "pets": [
+                      {
+                        "id": 17,
+                        "name": "Greedy Raven"
+                      }
+                    ]
+                  },
+                  {
+                    "equipment": [
+                      {
+                        "id": 13,
+                        "name": "Rocket Spear"
+                      },
+                      {
+                        "id": 6,
+                        "name": "Seeking Shield"
+                      }
+                    ],
+                    "id": 4,
+                    "name": "Royal Champion",
+                    "pets": [
+                      {
+                        "id": 4,
+                        "name": "Phoenix"
+                      }
+                    ]
+                  },
+                  {
+                    "equipment": [
+                      {
+                        "id": 43,
+                        "name": "Dark Orb"
+                      },
+                      {
+                        "id": 49,
+                        "name": "Meteor Staff"
+                      }
+                    ],
+                    "id": 6,
+                    "name": "Minion Prince",
+                    "pets": [
+                      {
+                        "id": 16,
+                        "name": "Sneezy"
+                      }
+                    ]
+                  }
+                ],
+                "reinforcements": [
+                  {
+                    "count": 1,
+                    "id": 5,
+                    "name": "Balloon"
+                  },
+                  {
+                    "count": 1,
+                    "id": 63,
+                    "name": "Inferno Dragon"
+                  },
+                  {
+                    "count": 1,
+                    "id": 76,
+                    "name": "Ice Hound"
+                  }
+                ],
+                "spells": [
+                  {
+                    "count": 1,
+                    "id": 10,
+                    "name": "Earthquake Spell"
+                  },
+                  {
+                    "count": 5,
+                    "id": 35,
+                    "name": "Invisibility Spell"
+                  },
+                  {
+                    "count": 1,
+                    "id": 9,
+                    "name": "Poison Spell"
+                  },
+                  {
+                    "count": 2,
+                    "id": 120,
+                    "name": "Totem Spell"
+                  },
+                  {
+                    "count": 2,
+                    "id": 5,
+                    "name": "Freeze Spell"
+                  }
+                ],
+                "troops": [
+                  {
+                    "count": 5,
+                    "id": 1,
+                    "name": "Archer"
+                  },
+                  {
+                    "count": 2,
+                    "id": 0,
+                    "name": "Barbarian"
+                  },
+                  {
+                    "count": 1,
+                    "id": 12,
+                    "name": "Valkyrie"
+                  },
+                  {
+                    "count": 12,
+                    "id": 199,
+                    "name": "Unknown ID 199"
+                  },
+                  {
+                    "count": 1,
+                    "id": 23,
+                    "name": "Baby Dragon"
+                  },
+                  {
+                    "count": 2,
+                    "id": 76,
+                    "name": "Ice Hound"
+                  },
+                  {
+                    "count": 3,
+                    "id": 63,
+                    "name": "Inferno Dragon"
+                  },
+                  {
+                    "count": 1,
+                    "id": 188,
+                    "name": "Sky Wagon"
+                  },
+                  {
+                    "count": 1,
+                    "id": 6,
+                    "name": "Wizard"
+                  },
+                  {
+                    "count": 3,
+                    "id": 10,
+                    "name": "Minion"
+                  }
+                ]
+              }
+            },
+            "armyLabel": "Ice Hound Composition",
+            "armyShareCode": "h0p11e51_63-2m1p17e5_4-4p4e13_6-6p16e49_43i1x5-1x63-1x76d1x70-2x11u5x1-2x0-1x12-12x199-1x23-2x76-3x63-1x188-1x6-3x10s1x10-5x35-1x9-2x120-2x5",
+            "battleTime": 154,
+            "battleTimestamp": "20270101T084633.000Z",
+            "battleType": "legend",
+            "destructionPercentage": 100,
+            "opponentName": "HendrikLamaar",
+            "opponentTag": "#98G9RQLYG",
+            "opponentTownHallLevel": 18,
+            "playerName": "VCL.J❤️G⭐️⭐️♾️",
+            "playerTag": "#YU98CUU8",
+            "playerTownHallLevel": null,
+            "polled_at": "2027-01-01T09:39:09.010728+00:00",
+            "sourcePollAt": "2027-01-01T09:39:09.010728+00:00",
+            "spellStyle": "Invis Charge",
+            "stars": 3,
+            "tracking_day": "2027-01-01"
+          },
+          "name": "VCL.J❤️G⭐️⭐️♾️",
+          "stats": {
+            "attack_count": 5,
+            "avg_destruction": 100.0,
+            "avg_stars": 3.0,
+            "destruction_total": 500,
+            "stars_total": 15,
+            "three_star_rate": 100.0
+          },
+          "tag": "#YU98CUU8"
+        }
+      ],
+      "stats": {
+        "attack_count": 5,
+        "avg_destruction": 100.0,
+        "avg_stars": 3.0,
+        "destruction_total": 500,
+        "stars_total": 15,
+        "three_star_rate": 100.0
+      },
+      "uniqueUsers": 1
+    },
+    {
+      "count": 5,
+      "example": {
+        "decoded": true,
+        "fullArmy": true,
         "raw": "h0p10e63_32-1p9e48_39-2p16e24_5-7p4e60_59i2x5-2x58-1x110d1x5-1x70u8x132-1x203-1x4-3x109-2x28-1x58-2x195-1x135-1x5-1x82-2x1s2x109-3x98-2x120-1x9",
         "sections": {
           "clanCastleSpells": [
@@ -41903,447 +42558,6 @@
       "example": {
         "decoded": true,
         "fullArmy": true,
-        "raw": "h0p11e51_63-2m1p17e5_4-4p4e13_6-6p16e49_43i1x5-1x63-1x76d1x70-2x11u1x6-5x1-2x76-12x199-3x63-1x188-1x12-1x23-3x10-2x0s1x10-5x35-2x5-1x9-2x120",
-        "sections": {
-          "clanCastleSpells": [
-            {
-              "count": 1,
-              "id": 70,
-              "name": "Overgrowth Spell"
-            },
-            {
-              "count": 2,
-              "id": 11,
-              "name": "Haste Spell"
-            }
-          ],
-          "heroes": [
-            {
-              "equipment": [
-                {
-                  "id": 51,
-                  "name": "Stick Horse"
-                },
-                {
-                  "id": 63,
-                  "name": "Unknown ID 63"
-                }
-              ],
-              "id": 0,
-              "name": "Barbarian King",
-              "pets": [
-                {
-                  "id": 11,
-                  "name": "Angry Jelly"
-                }
-              ]
-            },
-            {
-              "equipment": [
-                {
-                  "id": 4,
-                  "name": "Eternal Tome"
-                },
-                {
-                  "id": 5,
-                  "name": "Life Gem"
-                }
-              ],
-              "id": 2,
-              "name": "Grand Warden",
-              "pets": [
-                {
-                  "id": 17,
-                  "name": "Greedy Raven"
-                }
-              ]
-            },
-            {
-              "equipment": [
-                {
-                  "id": 13,
-                  "name": "Rocket Spear"
-                },
-                {
-                  "id": 6,
-                  "name": "Seeking Shield"
-                }
-              ],
-              "id": 4,
-              "name": "Royal Champion",
-              "pets": [
-                {
-                  "id": 4,
-                  "name": "Phoenix"
-                }
-              ]
-            },
-            {
-              "equipment": [
-                {
-                  "id": 43,
-                  "name": "Dark Orb"
-                },
-                {
-                  "id": 49,
-                  "name": "Meteor Staff"
-                }
-              ],
-              "id": 6,
-              "name": "Minion Prince",
-              "pets": [
-                {
-                  "id": 16,
-                  "name": "Sneezy"
-                }
-              ]
-            }
-          ],
-          "reinforcements": [
-            {
-              "count": 1,
-              "id": 5,
-              "name": "Balloon"
-            },
-            {
-              "count": 1,
-              "id": 63,
-              "name": "Inferno Dragon"
-            },
-            {
-              "count": 1,
-              "id": 76,
-              "name": "Ice Hound"
-            }
-          ],
-          "spells": [
-            {
-              "count": 1,
-              "id": 10,
-              "name": "Earthquake Spell"
-            },
-            {
-              "count": 5,
-              "id": 35,
-              "name": "Invisibility Spell"
-            },
-            {
-              "count": 2,
-              "id": 5,
-              "name": "Freeze Spell"
-            },
-            {
-              "count": 1,
-              "id": 9,
-              "name": "Poison Spell"
-            },
-            {
-              "count": 2,
-              "id": 120,
-              "name": "Totem Spell"
-            }
-          ],
-          "troops": [
-            {
-              "count": 1,
-              "id": 6,
-              "name": "Wizard"
-            },
-            {
-              "count": 5,
-              "id": 1,
-              "name": "Archer"
-            },
-            {
-              "count": 2,
-              "id": 76,
-              "name": "Ice Hound"
-            },
-            {
-              "count": 12,
-              "id": 199,
-              "name": "Unknown ID 199"
-            },
-            {
-              "count": 3,
-              "id": 63,
-              "name": "Inferno Dragon"
-            },
-            {
-              "count": 1,
-              "id": 188,
-              "name": "Sky Wagon"
-            },
-            {
-              "count": 1,
-              "id": 12,
-              "name": "Valkyrie"
-            },
-            {
-              "count": 1,
-              "id": 23,
-              "name": "Baby Dragon"
-            },
-            {
-              "count": 3,
-              "id": 10,
-              "name": "Minion"
-            },
-            {
-              "count": 2,
-              "id": 0,
-              "name": "Barbarian"
-            }
-          ]
-        }
-      },
-      "label": "Ice Hound Composition - Invis Charge",
-      "players": [
-        {
-          "attack_count": 2,
-          "best_attack": {
-            "armyDecoded": {
-              "decoded": true,
-              "fullArmy": true,
-              "raw": "h0p11e51_63-2m1p17e5_4-4p4e13_6-6p16e49_43i1x5-1x63-1x76d1x70-2x11u1x6-1x12-5x1-2x0-2x76-12x199-3x63-1x188-1x23-3x10s5x35-1x10-2x120-2x5-1x9",
-              "sections": {
-                "clanCastleSpells": [
-                  {
-                    "count": 1,
-                    "id": 70,
-                    "name": "Overgrowth Spell"
-                  },
-                  {
-                    "count": 2,
-                    "id": 11,
-                    "name": "Haste Spell"
-                  }
-                ],
-                "heroes": [
-                  {
-                    "equipment": [
-                      {
-                        "id": 51,
-                        "name": "Stick Horse"
-                      },
-                      {
-                        "id": 63,
-                        "name": "Unknown ID 63"
-                      }
-                    ],
-                    "id": 0,
-                    "name": "Barbarian King",
-                    "pets": [
-                      {
-                        "id": 11,
-                        "name": "Angry Jelly"
-                      }
-                    ]
-                  },
-                  {
-                    "equipment": [
-                      {
-                        "id": 4,
-                        "name": "Eternal Tome"
-                      },
-                      {
-                        "id": 5,
-                        "name": "Life Gem"
-                      }
-                    ],
-                    "id": 2,
-                    "name": "Grand Warden",
-                    "pets": [
-                      {
-                        "id": 17,
-                        "name": "Greedy Raven"
-                      }
-                    ]
-                  },
-                  {
-                    "equipment": [
-                      {
-                        "id": 13,
-                        "name": "Rocket Spear"
-                      },
-                      {
-                        "id": 6,
-                        "name": "Seeking Shield"
-                      }
-                    ],
-                    "id": 4,
-                    "name": "Royal Champion",
-                    "pets": [
-                      {
-                        "id": 4,
-                        "name": "Phoenix"
-                      }
-                    ]
-                  },
-                  {
-                    "equipment": [
-                      {
-                        "id": 43,
-                        "name": "Dark Orb"
-                      },
-                      {
-                        "id": 49,
-                        "name": "Meteor Staff"
-                      }
-                    ],
-                    "id": 6,
-                    "name": "Minion Prince",
-                    "pets": [
-                      {
-                        "id": 16,
-                        "name": "Sneezy"
-                      }
-                    ]
-                  }
-                ],
-                "reinforcements": [
-                  {
-                    "count": 1,
-                    "id": 5,
-                    "name": "Balloon"
-                  },
-                  {
-                    "count": 1,
-                    "id": 63,
-                    "name": "Inferno Dragon"
-                  },
-                  {
-                    "count": 1,
-                    "id": 76,
-                    "name": "Ice Hound"
-                  }
-                ],
-                "spells": [
-                  {
-                    "count": 5,
-                    "id": 35,
-                    "name": "Invisibility Spell"
-                  },
-                  {
-                    "count": 1,
-                    "id": 10,
-                    "name": "Earthquake Spell"
-                  },
-                  {
-                    "count": 2,
-                    "id": 120,
-                    "name": "Totem Spell"
-                  },
-                  {
-                    "count": 2,
-                    "id": 5,
-                    "name": "Freeze Spell"
-                  },
-                  {
-                    "count": 1,
-                    "id": 9,
-                    "name": "Poison Spell"
-                  }
-                ],
-                "troops": [
-                  {
-                    "count": 1,
-                    "id": 6,
-                    "name": "Wizard"
-                  },
-                  {
-                    "count": 1,
-                    "id": 12,
-                    "name": "Valkyrie"
-                  },
-                  {
-                    "count": 5,
-                    "id": 1,
-                    "name": "Archer"
-                  },
-                  {
-                    "count": 2,
-                    "id": 0,
-                    "name": "Barbarian"
-                  },
-                  {
-                    "count": 2,
-                    "id": 76,
-                    "name": "Ice Hound"
-                  },
-                  {
-                    "count": 12,
-                    "id": 199,
-                    "name": "Unknown ID 199"
-                  },
-                  {
-                    "count": 3,
-                    "id": 63,
-                    "name": "Inferno Dragon"
-                  },
-                  {
-                    "count": 1,
-                    "id": 188,
-                    "name": "Sky Wagon"
-                  },
-                  {
-                    "count": 1,
-                    "id": 23,
-                    "name": "Baby Dragon"
-                  },
-                  {
-                    "count": 3,
-                    "id": 10,
-                    "name": "Minion"
-                  }
-                ]
-              }
-            },
-            "armyLabel": "Ice Hound Composition",
-            "armyShareCode": "h0p11e51_63-2m1p17e5_4-4p4e13_6-6p16e49_43i1x5-1x63-1x76d1x70-2x11u1x6-1x12-5x1-2x0-2x76-12x199-3x63-1x188-1x23-3x10s5x35-1x10-2x120-2x5-1x9",
-            "battleTime": 149,
-            "battleTimestamp": "20270101T083604.000Z",
-            "battleType": "legend",
-            "destructionPercentage": 100,
-            "opponentName": "GAKU♠️Rula",
-            "opponentTag": "#CPLUCQ8",
-            "opponentTownHallLevel": 18,
-            "playerName": "VCL.J❤️G⭐️⭐️♾️",
-            "playerTag": "#YU98CUU8",
-            "playerTownHallLevel": null,
-            "polled_at": "2027-01-01T08:37:04.126292+00:00",
-            "sourcePollAt": "2027-01-01T08:37:04.126292+00:00",
-            "spellStyle": "Invis Charge",
-            "stars": 3,
-            "tracking_day": "2027-01-01"
-          },
-          "name": "VCL.J❤️G⭐️⭐️♾️",
-          "stats": {
-            "attack_count": 2,
-            "avg_destruction": 100.0,
-            "avg_stars": 3.0,
-            "destruction_total": 200,
-            "stars_total": 6,
-            "three_star_rate": 100.0
-          },
-          "tag": "#YU98CUU8"
-        }
-      ],
-      "stats": {
-        "attack_count": 2,
-        "avg_destruction": 100.0,
-        "avg_stars": 3.0,
-        "destruction_total": 200,
-        "stars_total": 6,
-        "three_star_rate": 100.0
-      },
-      "uniqueUsers": 1
-    },
-    {
-      "count": 2,
-      "example": {
-        "decoded": true,
-        "fullArmy": true,
         "raw": "h0p9e14_32-1p3e17_48-2p16e24_5-7p4e53_52i1x26-1x64-1x147d1x70-1x98u9x132-5x7-3x109-1x58-2x28-2x5-1x135-2x26-3x1-1x82s3x10-4x120-1x35-1x9-1x5-1x17",
         "sections": {
           "clanCastleSpells": [
@@ -42969,14 +43183,14 @@
       }
     },
     "#2PPJJUCUC": {
-      "best_army_count": 4,
+      "best_army_count": 7,
       "stats": {
-        "attack_count": 4,
-        "avg_destruction": 99.0,
-        "avg_stars": 2.75,
-        "destruction_total": 396,
-        "stars_total": 11,
-        "three_star_rate": 75.0
+        "attack_count": 7,
+        "avg_destruction": 95.571,
+        "avg_stars": 2.571,
+        "destruction_total": 669,
+        "stars_total": 18,
+        "three_star_rate": 57.143
       }
     },
     "#2QQVPPLUV": {
@@ -43230,6 +43444,17 @@
         "destruction_total": 200,
         "stars_total": 6,
         "three_star_rate": 100.0
+      }
+    },
+    "#8UUPLV9CG": {
+      "best_army_count": 4,
+      "stats": {
+        "attack_count": 4,
+        "avg_destruction": 99.0,
+        "avg_stars": 2.75,
+        "destruction_total": 396,
+        "stars_total": 11,
+        "three_star_rate": 75.0
       }
     },
     "#8VGJRV9VJ": {
@@ -44597,13 +44822,13 @@
       }
     },
     "#YU98CUU8": {
-      "best_army_count": 2,
+      "best_army_count": 5,
       "stats": {
-        "attack_count": 2,
+        "attack_count": 5,
         "avg_destruction": 100.0,
         "avg_stars": 3.0,
-        "destruction_total": 200,
-        "stars_total": 6,
+        "destruction_total": 500,
+        "stars_total": 15,
         "three_star_rate": 100.0
       }
     },
@@ -44647,17 +44872,17 @@
     "tracking_day": "2027-01-01"
   },
   "stats": {
-    "attack_records": 1314,
+    "attack_records": 1331,
     "avg_attacks_per_player": 5.3,
     "favorite_groups": 31,
     "most_popular_army": 249,
     "overall": {
-      "attack_count": 885,
-      "avg_destruction": 95.529,
-      "avg_stars": 2.576,
-      "destruction_total": 84543,
-      "stars_total": 2280,
-      "three_star_rate": 61.808
+      "attack_count": 895,
+      "avg_destruction": 95.544,
+      "avg_stars": 2.578,
+      "destruction_total": 85512,
+      "stars_total": 2307,
+      "three_star_rate": 61.899
     },
     "top_players": 200
   },
